@@ -1,0 +1,154 @@
+/* HeroSection CSS */
+
+.hero-section {
+  position: relative;
+  padding: 60px 0 100px;
+  background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 60%);
+  overflow: hidden;
+  text-align: center;
+}
+
+.hero-bg-glow {
+  position: absolute;
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(13, 92, 58, 0.05) 50%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Eyebrow */
+.hero-eyebrow-wrap {
+  margin-bottom: 20px;
+}
+
+.hero-eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid var(--color-slate-200);
+  box-shadow: var(--shadow-sm);
+  padding: 6px 14px 6px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+}
+
+.pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+  display: inline-block;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+.pill-text {
+  font-weight: 600;
+  color: var(--color-slate-700);
+}
+
+.pill-tag {
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+
+/* Titles */
+.hero-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+  max-width: 950px;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}
+
+.hero-subtitle {
+  font-size: 1.18rem;
+  color: var(--color-slate-600);
+  max-width: 800px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* CTAs */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.hero-cta-btn {
+  box-shadow: 0 8px 24px rgba(13, 92, 58, 0.28);
+}
+
+/* Checkpoints */
+.hero-trust-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-pill);
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-slate-700);
+}
+
+.trust-icon {
+  color: var(--color-primary);
+}
+
+/* Screen Wrapper */
+.hero-screen-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 10px;
+}
+
+.hero-screen-glow {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  right: 5%;
+  bottom: 0;
+  background: radial-gradient(ellipse at center, rgba(16, 185, 129, 0.2) 0%, transparent 70%);
+  filter: blur(40px);
+  z-index: -1;
+}

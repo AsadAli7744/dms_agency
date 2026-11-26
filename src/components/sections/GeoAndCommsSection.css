@@ -1,0 +1,141 @@
+/* GeoAndCommsSection CSS */
+
+.geo-comms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 36px;
+  align-items: flex-start;
+}
+
+@media (max-width: 992px) {
+  .geo-comms-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.geo-col {
+  padding: 30px;
+}
+
+.geo-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.geo-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.geo-card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+}
+
+.geo-card-desc {
+  font-size: 0.85rem;
+  color: var(--color-slate-500);
+}
+
+.geo-tiers-stepper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tier-step-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  background: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.tier-step-item:hover {
+  background: #ffffff;
+  border-color: var(--color-primary-light);
+  transform: translateX(3px);
+}
+
+.tier-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: var(--color-primary-subtle);
+  padding: 3px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.tier-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.tier-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-slate-800);
+}
+
+.tier-desc {
+  font-size: 0.75rem;
+  color: var(--color-slate-500);
+}
+
+/* Comms col */
+.comms-screen-wrapper {
+  margin-bottom: 24px;
+}
+
+.comms-features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .comms-features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.comm-feature-box {
+  background: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  transition: all var(--transition-fast);
+}
+
+.comm-feature-box:hover {
+  background: #ffffff;
+  border-color: var(--color-slate-300);
+  box-shadow: var(--shadow-xs);
+}
+
+.comm-feature-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--color-slate-800);
+  margin-bottom: 4px;
+}
+
+.comm-feature-desc {
+  font-size: 0.82rem;
+  color: var(--color-slate-500);
+  line-height: 1.5;
+}

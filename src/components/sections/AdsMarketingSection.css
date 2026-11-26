@@ -1,0 +1,114 @@
+/* AdsMarketingSection CSS */
+
+.ads-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-bottom: 44px;
+}
+
+@media (max-width: 992px) {
+  .ads-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .ads-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ads-pillar-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-xs);
+}
+
+.ads-pillar-card:hover {
+  border-color: var(--color-accent-amber);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+.ads-pillar-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #b45309;
+  background: #fef3c7;
+  padding: 3px 8px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.ads-pillar-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.ads-pillar-desc {
+  font-size: 0.85rem;
+  color: var(--color-slate-600);
+  line-height: 1.5;
+}
+
+.ads-screen-wrapper {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+}
+
+.ads-coverage-strip {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.strip-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-slate-800);
+}
+
+.strip-networks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.network-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--color-slate-100);
+  color: var(--color-slate-700);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-slate-200);
+}
+
+.strip-cta-btn {
+  margin-left: auto;
+}
+
+@media (max-width: 992px) {
+  .strip-cta-btn {
+    margin-left: 0;
+  }
+}

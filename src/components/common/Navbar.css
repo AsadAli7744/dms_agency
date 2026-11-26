@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Navbar CSS — Modern, Sleek, Single-Line Navigation
+   ========================================================================== */
+
+/* Top Announcement */
+.top-announcement-bar {
+  background: linear-gradient(90deg, #064e3b 0%, #0d5c3a 50%, #064e3b 100%);
+  color: #ffffff;
+  padding: 7px 16px;
+  font-size: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.announcement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.announcement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(16, 185, 129, 0.25);
+  color: #a7f3d0;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.announcement-text {
+  color: #ecfdf5;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.announcement-link {
+  color: #ffffff;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity var(--transition-fast);
+  white-space: nowrap;
+}
+
+.announcement-link:hover {
+  opacity: 0.85;
+}
+
+/* Sticky Header */
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-slate-200);
+  transition: all var(--transition-base);
+}
+
+.navbar-scrolled {
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.07);
+}
+
+.navbar-container-fluid {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  gap: 16px;
+}
+
+/* Brand */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.brand-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  box-shadow: 0 4px 10px rgba(13, 92, 58, 0.2);
+  flex-shrink: 0;
+}
+
+.brand-text-group {
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+}
+
+.brand-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.brand-accent {
+  color: var(--color-primary);
+}
+
+.brand-tagline {
+  font-size: 0.65rem;
+  color: var(--color-slate-500);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* Desktop Navigation */
+.desktop-nav {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .desktop-nav {
+    display: flex;
+  }
+}
+
+.nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-slate-600);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap !important;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.nav-item:hover {
+  color: var(--color-primary);
+  background-color: var(--color-slate-100);
+}
+
+/* Dropdown Menu */
+.nav-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.nav-item-dropdown {
+  cursor: pointer;
+}
+
+.dropdown-caret {
+  transition: transform var(--transition-fast);
+  color: var(--color-slate-400);
+}
+
+.dropdown-caret.open {
+  transform: rotate(180deg);
+  color: var(--color-primary);
+}
+
+.modules-mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 580px;
+  background: #ffffff;
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.15);
+  padding: 18px;
+  margin-top: 10px;
+  z-index: 1100;
+}
+
+.mega-menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mega-menu-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.mega-menu-item:hover {
+  background: var(--color-slate-50);
+  transform: translateX(2px);
+}
+
+.mega-icon-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.mega-item-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+  line-height: 1.25;
+  margin-bottom: 2px;
+}
+
+.mega-item-desc {
+  font-size: 0.75rem;
+  color: var(--color-slate-500);
+  line-height: 1.35;
+}
+
+/* Actions */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.nav-login-btn {
+  display: none;
+  white-space: nowrap !important;
+}
+
+@media (min-width: 640px) {
+  .nav-login-btn {
+    display: inline-flex;
+  }
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  white-space: nowrap !important;
+}
+
+.mobile-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  color: var(--color-slate-700);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  .mobile-toggle-btn {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  background: #ffffff;
+  border-top: 1px solid var(--color-slate-200);
+  padding: 20px 24px 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mobile-nav-item {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-slate-800);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-slate-100);
+  text-decoration: none;
+}
+
+.mobile-nav-item:hover {
+  color: var(--color-primary);
+}
+
+.mobile-drawer-actions {
+  margin-top: 20px;
+}

@@ -1,0 +1,99 @@
+/* ReconciliationSection CSS */
+
+.recon-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+@media (max-width: 992px) {
+  .recon-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .recon-process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.recon-step-card {
+  background: #ffffff;
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  position: relative;
+  transition: all var(--transition-base);
+}
+
+.recon-step-card:hover {
+  border-color: var(--color-primary-light);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+.recon-step-number {
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-family: var(--font-family-display);
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+.recon-step-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-slate-900);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.recon-step-desc {
+  font-size: 0.84rem;
+  color: var(--color-slate-500);
+  line-height: 1.5;
+}
+
+.recon-screen-container {
+  max-width: 1100px;
+  margin: 0 auto 36px;
+}
+
+.recon-bottom-bar {
+  background: #ffffff;
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.recon-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.recon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.recon-bar-text {
+  font-size: 0.88rem;
+  color: var(--color-slate-600);
+  font-weight: 500;
+}

@@ -1,0 +1,165 @@
+/* PricingSection CSS */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: stretch;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 992px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto 50px;
+  }
+}
+
+.pricing-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-base);
+}
+
+.pricing-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-slate-300);
+}
+
+.pricing-card.highlighted {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 12px 35px -8px rgba(13, 92, 58, 0.2);
+  background: #ffffff;
+}
+
+.popular-badge-ribbon {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, #10b981 100%);
+  color: #ffffff;
+  padding: 4px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(13, 92, 58, 0.25);
+}
+
+.pricing-card-header {
+  border-bottom: 1px solid var(--color-slate-100);
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+}
+
+.pricing-tier-name {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+  margin: 12px 0 8px;
+}
+
+.pricing-tier-desc {
+  font-size: 0.88rem;
+  color: var(--color-slate-500);
+  line-height: 1.5;
+  min-height: 48px;
+  margin-bottom: 16px;
+}
+
+.pricing-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.pricing-amount {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+  font-family: var(--font-family-display);
+}
+
+.pricing-period {
+  font-size: 0.95rem;
+  color: var(--color-slate-500);
+}
+
+/* Features */
+.pricing-features-list {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.features-headline {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-slate-700);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.tier-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--color-slate-700);
+  line-height: 1.4;
+}
+
+.tier-check-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pricing-card-footer {
+  margin-top: auto;
+}
+
+/* Custom Agency Box */
+.agency-custom-box {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-lg);
+  padding: 30px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.agency-custom-content {
+  max-width: 750px;
+}
+
+.agency-custom-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-slate-900);
+  margin-bottom: 6px;
+}
+
+.agency-custom-desc {
+  font-size: 0.9rem;
+  color: var(--color-slate-600);
+}
